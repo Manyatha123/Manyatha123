@@ -31,7 +31,7 @@
 
 ### 👩‍💻 About Me
 
-- 🔭 **3.7 years** at Deloitte building test automation frameworks for US enterprise clients — **Aflac** (insurance) and **Kroger** (grocery e-commerce)
+- 🔭 **3.11 years** at Deloitte building test automation frameworks for US enterprise clients — **Aflac** (insurance) and **Kroger** (grocery e-commerce)
 - 🏗 Specialize in **Data-Driven + Page Object Model hybrid** frameworks with Java, Selenium, TestNG, Cucumber, and Jenkins CI/CD
 - 🎯 Impact I've delivered:
   - **83% regression cycle-time reduction** (3 days → 4 hours) on Kroger e-commerce
